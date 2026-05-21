@@ -7,7 +7,7 @@ Project type: Gemini Vision OCR calling guide and image strategy lab
 Public page:
 
 ```text
-https://falo-taiwan.github.io/gemini35-ocr/
+https://falo-chinese.github.io/gemini35-ocr/
 ```
 
 ## What This Repo Is
