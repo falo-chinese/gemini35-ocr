@@ -4,6 +4,12 @@ Falo x Force Cheng
 Public knowledge release: 2026-05-20  
 Project type: Gemini Vision OCR calling guide and image strategy lab
 
+Public page:
+
+```text
+https://falo-taiwan.github.io/gemini35-ocr/
+```
+
 ## What This Repo Is
 
 This repo explains how to call Gemini vision models for OCR-like document understanding, with a practical image-preprocessing strategy for full-page A4 documents.
@@ -118,4 +124,3 @@ Official Google AI docs used for this public guide:
 - Gemini 3.1 Flash-Lite model page: https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite
 - Gemini 3.5 Flash model page: https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash
 - Gemini image understanding guide: https://ai.google.dev/gemini-api/docs/image-understanding
-
